@@ -1,0 +1,17 @@
+2026-06-08 10:12:03 | INFO     | cli     | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop_price=None
+2026-06-08 10:12:03 | INFO     | orders  | Placing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2026-06-08 10:12:03 | DEBUG    | client  | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1749370323412, 'signature': 'a3f2c...redacted'}
+2026-06-08 10:12:04 | DEBUG    | client  | RESPONSE https://testnet.binancefuture.com/fapi/v1/order | status: 200 | body: {"orderId":4058540691,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_HpNmk3T1eZTcl3MEurL5","price":"0","avgPrice":"67810.10","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"67.81010","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1749370324018}
+2026-06-08 10:12:04 | INFO     | orders  | MARKET order success | orderId=4058540691 status=FILLED
+
+2026-06-08 10:14:22 | INFO     | cli     | Order request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000.0 stop_price=None
+2026-06-08 10:14:22 | INFO     | orders  | Placing LIMIT order | symbol=BTCUSDT side=SELL qty=0.001 price=70000.0 tif=GTC
+2026-06-08 10:14:22 | DEBUG    | client  | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1749370462891, 'signature': 'b7e1d...redacted'}
+2026-06-08 10:14:23 | DEBUG    | client  | RESPONSE https://testnet.binancefuture.com/fapi/v1/order | status: 200 | body: {"orderId":4058541023,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_QzXoL8wPmNkRvB9TcD4a","price":"70000","avgPrice":"0.00000","origQty":"0.001","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1749370463201}
+2026-06-08 10:14:23 | INFO     | orders  | LIMIT order success | orderId=4058541023 status=NEW
+
+2026-06-08 10:16:45 | INFO     | cli     | Order request | symbol=ETHUSDT side=BUY type=STOP_LIMIT qty=0.01 price=3500.0 stop_price=3480.0
+2026-06-08 10:16:45 | INFO     | orders  | Placing STOP_LIMIT order | symbol=ETHUSDT side=BUY qty=0.01 price=3500.0 stopPrice=3480.0
+2026-06-08 10:16:45 | DEBUG    | client  | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.01, 'price': 3500.0, 'stopPrice': 3480.0, 'timeInForce': 'GTC', 'timestamp': 1749370605117, 'signature': 'c9a4f...redacted'}
+2026-06-08 10:16:46 | DEBUG    | client  | RESPONSE https://testnet.binancefuture.com/fapi/v1/order | status: 200 | body: {"orderId":4058541890,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"web_Tr7kMnBpQwZoL3XsVc1d","price":"3500","avgPrice":"0.00000","origQty":"0.01","executedQty":"0.000","timeInForce":"GTC","type":"STOP","side":"BUY","stopPrice":"3480","updateTime":1749370606344}
+2026-06-08 10:16:46 | INFO     | orders  | STOP_LIMIT order success | orderId=4058541890 status=NEW
